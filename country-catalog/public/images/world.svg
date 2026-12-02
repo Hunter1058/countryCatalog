@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="390" viewBox="0 0 720 390" role="img" aria-labelledby="title description">
+  <title id="title">Globe illustration</title>
+  <desc id="description">Blue and green globe with stylized continents and small travel location pins.</desc>
+  <defs>
+    <linearGradient id="ocean" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#68b6e7"/>
+      <stop offset="1" stop-color="#1974ad"/>
+    </linearGradient>
+    <clipPath id="sphere">
+      <circle cx="350" cy="193" r="163"/>
+    </clipPath>
+  </defs>
+  <circle cx="350" cy="193" r="183" fill="#e2eff9"/>
+  <circle cx="350" cy="193" r="163" fill="url(#ocean)"/>
+  <g clip-path="url(#sphere)">
+    <g fill="none" stroke="#caeafa" stroke-width="2" opacity=".55">
+      <ellipse cx="350" cy="193" rx="80" ry="163"/>
+      <ellipse cx="350" cy="193" rx="135" ry="163"/>
+      <path d="M187 193h326M207 121h286M207 265h286"/>
+      <path d="M350 30v326"/>
+    </g>
+    <g fill="#68c49d" stroke="#438b7a" stroke-width="2.2" stroke-linejoin="round">
+      <path d="M206 77l44-16 35 8 19 23-5 20-25 4-15 17 11 21-19 22-17-15-12-27-29-3-25-19z"/>
+      <path d="M284 164l22 12 15 24-7 29-19 33-5 34-18 34-20-15-3-29-14-25 5-33-19-28 23-31z"/>
+      <path d="M335 95l32-26 42-5 23 21 29-1 35 30-5 24-33-9-22 19-32-7-18 13-14-25-25 3z"/>
+      <path d="M359 164l31-6 33 23-4 34-23 37-12 46-19 7-14-33 7-27-17-38z"/>
+      <path d="M433 260l43-7 38 25-9 37-38 14-29-25z"/>
+      <path d="M221 42l39-13 27 19-15 13-32 4z"/>
+      <path d="M305 326l36 8 15 27-52 14-25-24z"/>
+    </g>
+  </g>
+  <circle cx="350" cy="193" r="163" fill="none" stroke="#ffffff" stroke-width="7"/>
+  <g fill="#14345a">
+    <path d="M274 76a21 21 0 0 0-21 21c0 15 21 38 21 38s21-23 21-38a21 21 0 0 0-21-21z"/>
+    <circle cx="274" cy="97" r="7" fill="#ffffff"/>
+    <path d="M438 143a21 21 0 0 0-21 21c0 15 21 38 21 38s21-23 21-38a21 21 0 0 0-21-21z"/>
+    <circle cx="438" cy="164" r="7" fill="#ffffff"/>
+    <path d="M373 230a19 19 0 0 0-19 19c0 14 19 35 19 35s19-21 19-35a19 19 0 0 0-19-19z"/>
+    <circle cx="373" cy="249" r="6" fill="#ffffff"/>
+  </g>
+  <g fill="#e6a754" opacity=".85">
+    <circle cx="112" cy="120" r="5"/><circle cx="604" cy="271" r="4"/><circle cx="580" cy="86" r="5"/>
+  </g>
+  <g fill="none" stroke="#98b8d0" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 10">
+    <path d="M116 142q30-24 64-25"/><path d="M540 86q-22 1-42 14"/><path d="M534 286q33 15 57-2"/>
+  </g>
+</svg>
